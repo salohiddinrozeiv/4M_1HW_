@@ -1,18 +1,13 @@
-function checkWords(sentence) {
-  const words = ["JS", "CSS", "HTML"];
-  return words.some(word => sentence.includes(word));
-}
+// const fun1 = (text) => {
+//   return /\b(?:JS|CSS|HTML)\b/i.test(text);
+// }
 
-console.log(checkWords("Я изучаю HTML и CSS"));
-console.log(checkWords("Привет, как дела?"));
+// console.log(fun1(" JS CSS HTML ")); 
 
-function fibonacci(n) {
-  if (n < 0) return null;
-  if (n === 0) return 0;
-  if (n === 1) return 1;
-  return fibonacci(n - 1) + fibonacci(n - 2);
-}
 
-for (let i = 0; i < 10; i++) {
-  console.log(fibonacci(i));
-}
+
+// const fib = (n) => {
+//   if (n <= 1) return n;
+//   return fib(n-1) + fib(n-2);
+// }
+// console.log(fib(6));
